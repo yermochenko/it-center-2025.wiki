@@ -30,9 +30,9 @@ for(int k = 0; k < array.length; k++) { // k - индекс для работы 
 
 ## Часть 2*
 
-Выполнить задание предыдущей части для варианта реализации класса [`by.vsu.ArrayList`](../blob/3-array-list-with-buffer/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) с поддержкой буфера.
+Выполнить задание предыдущей части для варианта реализации класса [`by.vsu.ArrayList`](../blob/6116dc26e9fbf53b8b3d81dbc56f49b02232eada/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) с поддержкой буфера.
 
-Для этого необходимо сдвинуть все элементы в массиве на одну позицию и уменьшить на $1$ размер массива (поле `length` класса [`by.vsu.ArrayList`](../blob/3-array-list-with-buffer/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java)). Сдвиг можно осуществить, копируя в текущий элемент массива ссылку на следующий элемент массива, начиная с удаляемого элемента:
+Для этого необходимо сдвинуть все элементы в массиве на одну позицию и уменьшить на $1$ размер массива (поле `length` класса [`by.vsu.ArrayList`](../blob/6116dc26e9fbf53b8b3d81dbc56f49b02232eada/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java)). Сдвиг можно осуществить, копируя в текущий элемент массива ссылку на следующий элемент массива, начиная с удаляемого элемента:
 
 ```java
 for(int k = i; k < array.length - 1; k++) {
@@ -40,7 +40,7 @@ for(int k = i; k < array.length - 1; k++) {
 }
 ```
 
-Модульные тесты из класса [`by.vsu.ArrayListRemoveTest`](../blob/3-array-list-with-buffer/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListRemoveTest.java) при этом также должны успешно выполняться.
+Модульные тесты из класса [`by.vsu.ArrayListRemoveTest`](../blob/6116dc26e9fbf53b8b3d81dbc56f49b02232eada/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListRemoveTest.java) при этом также должны успешно выполняться.
 
 ## Часть 3
 
@@ -74,9 +74,9 @@ for(int m = 0; m < newArray.length; m++) { // m - индекс для работ
 
 ## Часть 4*
 
-Выполнить задание предыдущей части для варианта реализации класса [`by.vsu.ArrayList`](../blob/3-array-list-with-buffer/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) с поддержкой буфера.
+Выполнить задание предыдущей части для варианта реализации класса [`by.vsu.ArrayList`](../blob/6116dc26e9fbf53b8b3d81dbc56f49b02232eada/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) с поддержкой буфера.
 
-Для этого необходимо сдвинуть все элементы в массиве на одну позицию и увеличить на $1$ размер массива (поле `length` класса [`by.vsu.ArrayList`](../blob/3-array-list-with-buffer/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java)). Сдвиг можно осуществить, копируя в текущий элемент массива ссылку на предыдущий элемент массива, начиная с конца массива до индекса вставляемого элемента:
+Для этого необходимо сдвинуть все элементы в массиве на одну позицию и увеличить на $1$ размер массива (поле `length` класса [`by.vsu.ArrayList`](../blob/6116dc26e9fbf53b8b3d81dbc56f49b02232eada/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java)). Сдвиг можно осуществить, копируя в текущий элемент массива ссылку на предыдущий элемент массива, начиная с конца массива до индекса вставляемого элемента:
 
 ```java
 for(int k = array.length - 1; k >= i; i++) {
@@ -86,7 +86,7 @@ for(int k = array.length - 1; k >= i; i++) {
 
 При этом сначала нужно убедиться, что в буфере есть место для вставляемого элемента (иначе увеличить буфер). После сдвига элементов в освободившуюся позицию нужно вставить новый элемент.
 
-Модульные тесты из класса [`by.vsu.ArrayListInsertTest`](../blob/3-array-list-with-buffer/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListInsertTest.java) при этом также должны успешно выполняться.
+Модульные тесты из класса [`by.vsu.ArrayListInsertTest`](../blob/6116dc26e9fbf53b8b3d81dbc56f49b02232eada/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListInsertTest.java) при этом также должны успешно выполняться.
 
 ## Часть 5
 
