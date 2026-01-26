@@ -2,7 +2,7 @@
 
 ## Часть 1
 
-Реализовать в классе [`by.vsu.ArrayList`](../blob/main/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) метод `remove()` так, чтобы успешно проходили все модульные тесты из класса [`by.vsu.ArrayListRemoveTest`](../blob/main/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListRemoveTest.java).
+Реализовать в классе [`by.vsu.ArrayList`](../blob/6954bf8b8b814117266e5c1b8947c2eef6998f86/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) метод `remove()` так, чтобы успешно проходили все модульные тесты из класса [`by.vsu.ArrayListRemoveTest`](../blob/6954bf8b8b814117266e5c1b8947c2eef6998f86/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListRemoveTest.java).
 
 Для этого необходимо создать новый массив с размером на единицу меньше размера текущего массива, а затем скопировать в новый массив все элементы из текущего, кроме удаляемого элемента. Это можно сделать несколькими способами. Приведём два возможных способа:
 
@@ -44,7 +44,7 @@ for(int k = i; k < array.length - 1; k++) {
 
 ## Часть 3
 
-Реализовать в классе [`by.vsu.ArrayList`](../blob/main/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) метод `insert()` так, чтобы успешно проходили все модульные тесты из класса [`by.vsu.ArrayListInsertTest`](../blob/main/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListInsertTest.java).
+Реализовать в классе [`by.vsu.ArrayList`](../blob/6954bf8b8b814117266e5c1b8947c2eef6998f86/3-generic-and-collections-example/src/main/java/by/vsu/ArrayList.java) метод `insert()` так, чтобы успешно проходили все модульные тесты из класса [`by.vsu.ArrayListInsertTest`](../blob/6954bf8b8b814117266e5c1b8947c2eef6998f86/3-generic-and-collections-example/src/test/java/by/vsu/ArrayListInsertTest.java).
 
 Для этого необходимо создать новый массив с размером на единицу больше размера текущего массива, а затем скопировать в новый массив все элементы из текущего, а также вставляемый элемент. Это можно сделать несколькими способами. Приведём два возможных способа:
 
